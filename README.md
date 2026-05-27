@@ -16,6 +16,6 @@ Independent consultant building **modern web systems** with clean code and pract
 - AI: OpenAI API, prompt engineering, workflow automation
 - Other: Supabase/Firebase, etc.
 
-**Currently available for freelance projects** → Check my [LinkedIn](link) or website.
+**Currently available for freelance projects** → Check my [LinkedIn](https://il.linkedin.com/in/yair-vahedy) or website.
 
 *Most client work is under private repositories for confidentiality.*
